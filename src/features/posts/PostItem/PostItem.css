@@ -1,0 +1,268 @@
+.post-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  padding: 22px;
+  margin-bottom: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+}
+
+.post-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.post-user-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.post-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.post-user-meta h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.post-user-meta p {
+  margin: 4px 0 2px;
+  font-size: 0.88rem;
+  color: #6b7280;
+}
+
+.post-edited {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.post-owner-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.post-owner-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 6px 8px;
+  transition: color 0.2s ease;
+}
+
+.post-owner-btn.edit {
+  color: #2563eb;
+}
+
+.post-owner-btn.edit:hover {
+  color: #1d4ed8;
+}
+
+.post-owner-btn.delete {
+  color: #dc2626;
+}
+
+.post-owner-btn.delete:hover {
+  color: #b91c1c;
+}
+
+.post-content h2 {
+  margin: 0 0 10px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.4;
+}
+
+.post-content p {
+  margin: 0;
+  color: #374151;
+  font-size: 1rem;
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+.post-edit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-edit-input,
+.post-edit-textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.96rem;
+  background: #f9fafb;
+  color: #111827;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.post-edit-input:focus,
+.post-edit-textarea:focus {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.post-edit-textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.post-edit-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.post-btn-primary,
+.post-btn-secondary {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.post-btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.18);
+}
+
+.post-btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.post-btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.post-btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.post-actions-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.post-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: #f8fafc;
+  color: #4b5563;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.post-action-btn:hover {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.post-comments-section {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+}
+
+@media (max-width: 768px) {
+  .post-card {
+    padding: 18px;
+  }
+
+  .post-card-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .post-owner-actions {
+    justify-content: flex-start;
+  }
+
+  .post-content h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .post-avatar {
+    width: 42px;
+    height: 42px;
+    font-size: 1rem;
+  }
+
+  .post-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .post-content p {
+    font-size: 0.95rem;
+  }
+
+  .post-actions-bar {
+    gap: 8px;
+  }
+
+  .post-action-btn {
+    flex: 1 1 calc(33.333% - 8px);
+    justify-content: center;
+    padding: 10px 8px;
+    font-size: 0.9rem;
+  }
+
+  .post-btn-primary,
+  .post-btn-secondary {
+    width: 100%;
+  }
+}
