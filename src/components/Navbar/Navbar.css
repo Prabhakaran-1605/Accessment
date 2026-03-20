@@ -1,0 +1,145 @@
+.navbar {
+  width: 100%;
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-logo:hover {
+  opacity: 0.9;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.navbar-user {
+  color: #f8fafc;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 8px 14px;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+
+.navbar-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.navbar-btn {
+  text-decoration: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.navbar-btn:hover {
+  transform: translateY(-1px);
+}
+
+.navbar-btn-primary {
+  background: #ffffff;
+  color: #4338ca;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.18);
+}
+
+.navbar-btn-primary:hover {
+  background: #f3f4f6;
+}
+
+.navbar-btn-secondary {
+  background: #ffffff;
+  color: #4338ca;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.18);
+}
+
+.navbar-btn-secondary:hover {
+  background: #f3f4f6;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 16px;
+  }
+
+  .navbar-right {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .navbar-logo {
+    font-size: 1.45rem;
+  }
+
+  .navbar-user {
+    font-size: 0.9rem;
+    width: 75%;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-right {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .navbar-link,
+  .navbar-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-user {
+    text-align: center;
+  }
+}
